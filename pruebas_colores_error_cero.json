@@ -1,0 +1,5893 @@
+{
+  "metadata": {
+    "generatedAt": "2026-04-08T22:43:23.064Z",
+    "datasetSize": 1289,
+    "selectionStrategy": "palette_varied_by_color_buckets",
+    "bucketLimit": 6,
+    "totalSelected": 30,
+    "totalExactMatches": 30,
+    "criteria": "top1.distance === 0",
+    "note": "Cada color objetivo fue tomado del dataset, por lo que el match exacto esperado es distance=0."
+  },
+  "buckets": {
+    "rojos_naranjas": 6,
+    "verdes": 6,
+    "azules": 6,
+    "grises_oscuros": 0,
+    "grises_medios": 6,
+    "grises_claros": 6,
+    "mixtos": 0
+  },
+  "tests": [
+    {
+      "id": 1,
+      "targetColor": {
+        "rgb": {
+          "r": 217,
+          "g": 214,
+          "b": 79
+        },
+        "hex": "#D9D64F",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 217,
+          "g": 214,
+          "b": 79,
+          "hex": "#D9D64F"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 50.75
+          },
+          {
+            "code": "AXX",
+            "oz": 91.03
+          },
+          {
+            "code": "C",
+            "oz": 1.94
+          },
+          {
+            "code": "DXE",
+            "oz": 0.28
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 50.75,
+            "origOz": 50.75,
+            "adjOz": 50.75
+          },
+          {
+            "code": "AXX",
+            "oz": 91.03,
+            "origOz": 91.03,
+            "adjOz": 91.03
+          },
+          {
+            "code": "C",
+            "oz": 1.94,
+            "origOz": 1.94,
+            "adjOz": 1.94
+          },
+          {
+            "code": "DXE",
+            "oz": 0.28,
+            "origOz": 0.28,
+            "adjOz": 0.28
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 217,
+            "g": 214,
+            "b": 79
+          },
+          "hex": "#D9D64F",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 50.75
+            },
+            {
+              "code": "AXX",
+              "oz": 91.03
+            },
+            {
+              "code": "C",
+              "oz": 1.94
+            },
+            {
+              "code": "DXE",
+              "oz": 0.28
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 24.413111231467404,
+          "baseCode": "A",
+          "rgb": {
+            "r": 193,
+            "g": 216,
+            "b": 75
+          },
+          "hex": "#C1D84B",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 24.22
+            },
+            {
+              "code": "C",
+              "oz": 2.16
+            },
+            {
+              "code": "DXE",
+              "oz": 0.62
+            },
+            {
+              "code": "BVE",
+              "oz": 116.97
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 26.28687885618983,
+          "baseCode": "A",
+          "rgb": {
+            "r": 208,
+            "g": 223,
+            "b": 102
+          },
+          "hex": "#D0DF66",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 53.12
+            },
+            {
+              "code": "AXX",
+              "oz": 48.34
+            },
+            {
+              "code": "DXE",
+              "oz": 0.38
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 26.627053911388696,
+          "baseCode": "A",
+          "rgb": {
+            "r": 229,
+            "g": 220,
+            "b": 102
+          },
+          "hex": "#E5DC66",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 60.22
+            },
+            {
+              "code": "AXX",
+              "oz": 51.72
+            },
+            {
+              "code": "C",
+              "oz": 1.63
+            },
+            {
+              "code": "DXE",
+              "oz": 0.13
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 27.367864366808018,
+          "baseCode": "A",
+          "rgb": {
+            "r": 204,
+            "g": 212,
+            "b": 55
+          },
+          "hex": "#CCD437",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 27.59
+            },
+            {
+              "code": "AXX",
+              "oz": 115.91
+            },
+            {
+              "code": "DXE",
+              "oz": 0.37
+            },
+            {
+              "code": "L",
+              "oz": 0.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "targetColor": {
+        "rgb": {
+          "r": 229,
+          "g": 220,
+          "b": 102
+        },
+        "hex": "#E5DC66",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 229,
+          "g": 220,
+          "b": 102,
+          "hex": "#E5DC66"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 60.22
+          },
+          {
+            "code": "AXX",
+            "oz": 51.72
+          },
+          {
+            "code": "C",
+            "oz": 1.63
+          },
+          {
+            "code": "DXE",
+            "oz": 0.13
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 60.22,
+            "origOz": 60.22,
+            "adjOz": 60.22
+          },
+          {
+            "code": "AXX",
+            "oz": 51.72,
+            "origOz": 51.72,
+            "adjOz": 51.72
+          },
+          {
+            "code": "C",
+            "oz": 1.63,
+            "origOz": 1.63,
+            "adjOz": 1.63
+          },
+          {
+            "code": "DXE",
+            "oz": 0.13,
+            "origOz": 0.13,
+            "adjOz": 0.13
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 229,
+            "g": 220,
+            "b": 102
+          },
+          "hex": "#E5DC66",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 60.22
+            },
+            {
+              "code": "AXX",
+              "oz": 51.72
+            },
+            {
+              "code": "C",
+              "oz": 1.63
+            },
+            {
+              "code": "DXE",
+              "oz": 0.13
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 20.396078054371138,
+          "baseCode": "A",
+          "rgb": {
+            "r": 249,
+            "g": 216,
+            "b": 102
+          },
+          "hex": "#F9D866",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 60.22
+            },
+            {
+              "code": "AXX",
+              "oz": 52.12
+            },
+            {
+              "code": "C",
+              "oz": 0.69
+            },
+            {
+              "code": "ORE",
+              "oz": 0.75
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 21.213203435596427,
+          "baseCode": "A",
+          "rgb": {
+            "r": 208,
+            "g": 223,
+            "b": 102
+          },
+          "hex": "#D0DF66",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 53.12
+            },
+            {
+              "code": "AXX",
+              "oz": 48.34
+            },
+            {
+              "code": "DXE",
+              "oz": 0.38
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 21.236760581595302,
+          "baseCode": "A",
+          "rgb": {
+            "r": 244,
+            "g": 219,
+            "b": 117
+          },
+          "hex": "#F4DB75",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 60.22
+            },
+            {
+              "code": "DXE",
+              "oz": 0.03
+            },
+            {
+              "code": "ORE",
+              "oz": 1.44
+            },
+            {
+              "code": "BVE",
+              "oz": 51.62
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 26.248809496813376,
+          "baseCode": "M",
+          "rgb": {
+            "r": 251,
+            "g": 234,
+            "b": 105
+          },
+          "hex": "#FBEA69",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "targetColor": {
+        "rgb": {
+          "r": 240,
+          "g": 231,
+          "b": 146
+        },
+        "hex": "#F0E792",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "M",
+        "sourceColor": {
+          "r": 240,
+          "g": 231,
+          "b": 146,
+          "hex": "#F0E792"
+        },
+        "tintsOriginal": [
+          {
+            "code": "AXX",
+            "oz": 31.62
+          },
+          {
+            "code": "C",
+            "oz": 1.88
+          },
+          {
+            "code": "DXE",
+            "oz": 0.06
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "AXX",
+            "oz": 31.62,
+            "origOz": 31.62,
+            "adjOz": 31.62
+          },
+          {
+            "code": "C",
+            "oz": 1.88,
+            "origOz": 1.88,
+            "adjOz": 1.88
+          },
+          {
+            "code": "DXE",
+            "oz": 0.06,
+            "origOz": 0.06,
+            "adjOz": 0.06
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "M",
+          "rgb": {
+            "r": 240,
+            "g": 231,
+            "b": 146
+          },
+          "hex": "#F0E792",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 31.62
+            },
+            {
+              "code": "C",
+              "oz": 1.88
+            },
+            {
+              "code": "DXE",
+              "oz": 0.06
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 12.36931687685298,
+          "baseCode": "M",
+          "rgb": {
+            "r": 250,
+            "g": 224,
+            "b": 148
+          },
+          "hex": "#FAE094",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 29.91
+            },
+            {
+              "code": "C",
+              "oz": 1.62
+            },
+            {
+              "code": "ORE",
+              "oz": 0.94
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 12.96148139681572,
+          "baseCode": "M",
+          "rgb": {
+            "r": 250,
+            "g": 229,
+            "b": 138
+          },
+          "hex": "#FAE58A",
+          "tints": [
+            {
+              "code": "ORE",
+              "oz": 1.34
+            },
+            {
+              "code": "BVE",
+              "oz": 36.28
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 13.92838827718412,
+          "baseCode": "M",
+          "rgb": {
+            "r": 251,
+            "g": 228,
+            "b": 138
+          },
+          "hex": "#FBE48A",
+          "tints": [
+            {
+              "code": "ORE",
+              "oz": 1.53
+            },
+            {
+              "code": "BVE",
+              "oz": 36.94
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 14.352700094407323,
+          "baseCode": "M",
+          "rgb": {
+            "r": 251,
+            "g": 225,
+            "b": 153
+          },
+          "hex": "#FBE199",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 26.62
+            },
+            {
+              "code": "C",
+              "oz": 0.53
+            },
+            {
+              "code": "ORE",
+              "oz": 1.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "targetColor": {
+        "rgb": {
+          "r": 242,
+          "g": 236,
+          "b": 188
+        },
+        "hex": "#F2ECBC",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 242,
+          "g": 236,
+          "b": 188,
+          "hex": "#F2ECBC"
+        },
+        "tintsOriginal": [
+          {
+            "code": "AXX",
+            "oz": 12.06
+          },
+          {
+            "code": "C",
+            "oz": 1.56
+          },
+          {
+            "code": "E",
+            "oz": 0.12
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "AXX",
+            "oz": 12.06,
+            "origOz": 12.06,
+            "adjOz": 12.06
+          },
+          {
+            "code": "C",
+            "oz": 1.56,
+            "origOz": 1.56,
+            "adjOz": 1.56
+          },
+          {
+            "code": "E",
+            "oz": 0.12,
+            "origOz": 0.12,
+            "adjOz": 0.12
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 242,
+            "g": 236,
+            "b": 188
+          },
+          "hex": "#F2ECBC",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 12.06
+            },
+            {
+              "code": "C",
+              "oz": 1.56
+            },
+            {
+              "code": "E",
+              "oz": 0.12
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 7.681145747868608,
+          "baseCode": "P",
+          "rgb": {
+            "r": 245,
+            "g": 235,
+            "b": 195
+          },
+          "hex": "#F5EBC3",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 3.37
+            },
+            {
+              "code": "BVE",
+              "oz": 4.47
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 7.874007874011811,
+          "baseCode": "P",
+          "rgb": {
+            "r": 249,
+            "g": 233,
+            "b": 190
+          },
+          "hex": "#F9E9BE",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 5
+            },
+            {
+              "code": "BVE",
+              "oz": 4.97
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 8.94427190999916,
+          "baseCode": "P",
+          "rgb": {
+            "r": 242,
+            "g": 228,
+            "b": 184
+          },
+          "hex": "#F2E4B8",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 6.41
+            },
+            {
+              "code": "E",
+              "oz": 0.12
+            },
+            {
+              "code": "BVE",
+              "oz": 5.44
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 9,
+          "baseCode": "P",
+          "rgb": {
+            "r": 249,
+            "g": 240,
+            "b": 192
+          },
+          "hex": "#F9F0C0",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 11.25
+            },
+            {
+              "code": "C",
+              "oz": 1.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "targetColor": {
+        "rgb": {
+          "r": 172,
+          "g": 171,
+          "b": 151
+        },
+        "hex": "#ACAB97",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 172,
+          "g": 171,
+          "b": 151,
+          "hex": "#ACAB97"
+        },
+        "tintsOriginal": [
+          {
+            "code": "AXX",
+            "oz": 2.88
+          },
+          {
+            "code": "C",
+            "oz": 2.88
+          },
+          {
+            "code": "DXE",
+            "oz": 0.28
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "AXX",
+            "oz": 2.88,
+            "origOz": 2.88,
+            "adjOz": 2.88
+          },
+          {
+            "code": "C",
+            "oz": 2.88,
+            "origOz": 2.88,
+            "adjOz": 2.88
+          },
+          {
+            "code": "DXE",
+            "oz": 0.28,
+            "origOz": 0.28,
+            "adjOz": 0.28
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 172,
+            "g": 171,
+            "b": 151
+          },
+          "hex": "#ACAB97",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 2.88
+            },
+            {
+              "code": "C",
+              "oz": 2.88
+            },
+            {
+              "code": "DXE",
+              "oz": 0.28
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 12.884098726725126,
+          "baseCode": "M",
+          "rgb": {
+            "r": 181,
+            "g": 164,
+            "b": 157
+          },
+          "hex": "#B5A49D",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 9.53
+            },
+            {
+              "code": "C",
+              "oz": 2.87
+            },
+            {
+              "code": "F",
+              "oz": 4.03
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 13.45362404707371,
+          "baseCode": "M",
+          "rgb": {
+            "r": 182,
+            "g": 171,
+            "b": 160
+          },
+          "hex": "#B6ABA0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 8.9
+            },
+            {
+              "code": "C",
+              "oz": 6.38
+            },
+            {
+              "code": "F",
+              "oz": 2.03
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 13.74772708486752,
+          "baseCode": "M",
+          "rgb": {
+            "r": 180,
+            "g": 161,
+            "b": 156
+          },
+          "hex": "#B4A19C",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 10
+            },
+            {
+              "code": "C",
+              "oz": 1.31
+            },
+            {
+              "code": "F",
+              "oz": 4.56
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 14.45683229480096,
+          "baseCode": "M",
+          "rgb": {
+            "r": 170,
+            "g": 158,
+            "b": 145
+          },
+          "hex": "#AA9E91",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 14.47
+            },
+            {
+              "code": "C",
+              "oz": 11.81
+            },
+            {
+              "code": "F",
+              "oz": 3.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "targetColor": {
+        "rgb": {
+          "r": 145,
+          "g": 144,
+          "b": 74
+        },
+        "hex": "#91904A",
+        "bucket": "rojos_naranjas"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 145,
+          "g": 144,
+          "b": 74,
+          "hex": "#91904A"
+        },
+        "tintsOriginal": [
+          {
+            "code": "C",
+            "oz": 33.12
+          },
+          {
+            "code": "RS",
+            "oz": 1.19
+          },
+          {
+            "code": "BVE",
+            "oz": 42.12
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "C",
+            "oz": 33.12,
+            "origOz": 33.12,
+            "adjOz": 33.12
+          },
+          {
+            "code": "RS",
+            "oz": 1.19,
+            "origOz": 1.19,
+            "adjOz": 1.19
+          },
+          {
+            "code": "BVE",
+            "oz": 42.12,
+            "origOz": 42.12,
+            "adjOz": 42.12
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 145,
+            "g": 144,
+            "b": 74
+          },
+          "hex": "#91904A",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 33.12
+            },
+            {
+              "code": "RS",
+              "oz": 1.19
+            },
+            {
+              "code": "BVE",
+              "oz": 42.12
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 19.44222209522358,
+          "baseCode": "A",
+          "rgb": {
+            "r": 129,
+            "g": 155,
+            "b": 75
+          },
+          "hex": "#819B4B",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 11.25
+            },
+            {
+              "code": "C",
+              "oz": 38.84
+            },
+            {
+              "code": "DXE",
+              "oz": 6.84
+            },
+            {
+              "code": "BVE",
+              "oz": 87.03
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 19.44222209522358,
+          "baseCode": "A",
+          "rgb": {
+            "r": 137,
+            "g": 127,
+            "b": 79
+          },
+          "hex": "#897F4F",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 6.22
+            },
+            {
+              "code": "C",
+              "oz": 37.31
+            },
+            {
+              "code": "DXE",
+              "oz": 1.84
+            },
+            {
+              "code": "L",
+              "oz": 31.16
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 21.18962010041709,
+          "baseCode": "A",
+          "rgb": {
+            "r": 127,
+            "g": 133,
+            "b": 76
+          },
+          "hex": "#7F854C",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 5.56
+            },
+            {
+              "code": "B",
+              "oz": 1.25
+            },
+            {
+              "code": "C",
+              "oz": 65.5
+            },
+            {
+              "code": "DXE",
+              "oz": 6
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.77154105707724,
+          "baseCode": "A",
+          "rgb": {
+            "r": 150,
+            "g": 164,
+            "b": 67
+          },
+          "hex": "#96A443",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 14.28
+            },
+            {
+              "code": "AXX",
+              "oz": 101.69
+            },
+            {
+              "code": "C",
+              "oz": 21.13
+            },
+            {
+              "code": "DXE",
+              "oz": 2.63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "targetColor": {
+        "rgb": {
+          "r": 83,
+          "g": 117,
+          "b": 108
+        },
+        "hex": "#53756C",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 83,
+          "g": 117,
+          "b": 108,
+          "hex": "#53756C"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 17.91
+          },
+          {
+            "code": "DXE",
+            "oz": 6.59
+          },
+          {
+            "code": "E",
+            "oz": 3.44
+          },
+          {
+            "code": "L",
+            "oz": 48.81
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 17.91,
+            "origOz": 17.91,
+            "adjOz": 17.91
+          },
+          {
+            "code": "DXE",
+            "oz": 6.59,
+            "origOz": 6.59,
+            "adjOz": 6.59
+          },
+          {
+            "code": "E",
+            "oz": 3.44,
+            "origOz": 3.44,
+            "adjOz": 3.44
+          },
+          {
+            "code": "L",
+            "oz": 48.81,
+            "origOz": 48.81,
+            "adjOz": 48.81
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 83,
+            "g": 117,
+            "b": 108
+          },
+          "hex": "#53756C",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 17.91
+            },
+            {
+              "code": "DXE",
+              "oz": 6.59
+            },
+            {
+              "code": "E",
+              "oz": 3.44
+            },
+            {
+              "code": "L",
+              "oz": 48.81
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 9.055385138137417,
+          "baseCode": "A",
+          "rgb": {
+            "r": 83,
+            "g": 116,
+            "b": 99
+          },
+          "hex": "#537463",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 31.5
+            },
+            {
+              "code": "C",
+              "oz": 47.62
+            },
+            {
+              "code": "E",
+              "oz": 64.87
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 18.681541692269406,
+          "baseCode": "A",
+          "rgb": {
+            "r": 86,
+            "g": 113,
+            "b": 126
+          },
+          "hex": "#56717E",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 22.75
+            },
+            {
+              "code": "E",
+              "oz": 24.72
+            },
+            {
+              "code": "F",
+              "oz": 1.09
+            },
+            {
+              "code": "L",
+              "oz": 27.84
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 19.6468827043885,
+          "baseCode": "A",
+          "rgb": {
+            "r": 83,
+            "g": 112,
+            "b": 89
+          },
+          "hex": "#537059",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 9.72
+            },
+            {
+              "code": "C",
+              "oz": 11.03
+            },
+            {
+              "code": "DXE",
+              "oz": 9.84
+            },
+            {
+              "code": "L",
+              "oz": 46.31
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 19.6468827043885,
+          "baseCode": "A",
+          "rgb": {
+            "r": 88,
+            "g": 98,
+            "b": 108
+          },
+          "hex": "#58626C",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 29.19
+            },
+            {
+              "code": "B",
+              "oz": 36.09
+            },
+            {
+              "code": "E",
+              "oz": 11.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "targetColor": {
+        "rgb": {
+          "r": 120,
+          "g": 158,
+          "b": 148
+        },
+        "hex": "#789E94",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 120,
+          "g": 158,
+          "b": 148,
+          "hex": "#789E94"
+        },
+        "tintsOriginal": [
+          {
+            "code": "DXE",
+            "oz": 27.31
+          },
+          {
+            "code": "F",
+            "oz": 12.09
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "DXE",
+            "oz": 27.31,
+            "origOz": 27.31,
+            "adjOz": 27.31
+          },
+          {
+            "code": "F",
+            "oz": 12.09,
+            "origOz": 12.09,
+            "adjOz": 12.09
+          }
+        ],
+        "tintCount": 2
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 120,
+            "g": 158,
+            "b": 148
+          },
+          "hex": "#789E94",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 27.31
+            },
+            {
+              "code": "F",
+              "oz": 12.09
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 11.789826122551595,
+          "baseCode": "P",
+          "rgb": {
+            "r": 129,
+            "g": 151,
+            "b": 151
+          },
+          "hex": "#819797",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 22.41
+            },
+            {
+              "code": "F",
+              "oz": 8.59
+            },
+            {
+              "code": "REE",
+              "oz": 5.78
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 18.138357147217054,
+          "baseCode": "M",
+          "rgb": {
+            "r": 122,
+            "g": 148,
+            "b": 133
+          },
+          "hex": "#7A9485",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 27.53
+            },
+            {
+              "code": "C",
+              "oz": 22.69
+            },
+            {
+              "code": "DXE",
+              "oz": 8.5
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 18.411952639521967,
+          "baseCode": "M",
+          "rgb": {
+            "r": 125,
+            "g": 153,
+            "b": 165
+          },
+          "hex": "#7D99A5",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 17.53
+            },
+            {
+              "code": "C",
+              "oz": 4.66
+            },
+            {
+              "code": "E",
+              "oz": 19.09
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.633307652783937,
+          "baseCode": "M",
+          "rgb": {
+            "r": 138,
+            "g": 146,
+            "b": 148
+          },
+          "hex": "#8A9294",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 36.38
+            },
+            {
+              "code": "C",
+              "oz": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "targetColor": {
+        "rgb": {
+          "r": 141,
+          "g": 178,
+          "b": 170
+        },
+        "hex": "#8DB2AA",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 141,
+          "g": 178,
+          "b": 170,
+          "hex": "#8DB2AA"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 0.72
+          },
+          {
+            "code": "DXE",
+            "oz": 13.62
+          },
+          {
+            "code": "F",
+            "oz": 5.56
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 0.72,
+            "origOz": 0.72,
+            "adjOz": 0.72
+          },
+          {
+            "code": "DXE",
+            "oz": 13.62,
+            "origOz": 13.62,
+            "adjOz": 13.62
+          },
+          {
+            "code": "F",
+            "oz": 5.56,
+            "origOz": 5.56,
+            "adjOz": 5.56
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 141,
+            "g": 178,
+            "b": 170
+          },
+          "hex": "#8DB2AA",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.72
+            },
+            {
+              "code": "DXE",
+              "oz": 13.62
+            },
+            {
+              "code": "F",
+              "oz": 5.56
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 18.49324200890693,
+          "baseCode": "P",
+          "rgb": {
+            "r": 144,
+            "g": 181,
+            "b": 152
+          },
+          "hex": "#90B598",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 23.44
+            },
+            {
+              "code": "DXE",
+              "oz": 12.84
+            },
+            {
+              "code": "F",
+              "oz": 2.69
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 18.920887928424502,
+          "baseCode": "P",
+          "rgb": {
+            "r": 123,
+            "g": 183,
+            "b": 173
+          },
+          "hex": "#7BB7AD",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 9.94
+            },
+            {
+              "code": "C",
+              "oz": 6.56
+            },
+            {
+              "code": "DXE",
+              "oz": 15.44
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 20.12461179749811,
+          "baseCode": "P",
+          "rgb": {
+            "r": 137,
+            "g": 161,
+            "b": 180
+          },
+          "hex": "#89A1B4",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 8.28
+            },
+            {
+              "code": "E",
+              "oz": 15.97
+            },
+            {
+              "code": "REE",
+              "oz": 7.22
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.95449840010015,
+          "baseCode": "P",
+          "rgb": {
+            "r": 124,
+            "g": 185,
+            "b": 182
+          },
+          "hex": "#7CB9B6",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 11.16
+            },
+            {
+              "code": "AXX",
+              "oz": 0.97
+            },
+            {
+              "code": "DXE",
+              "oz": 13.56
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "targetColor": {
+        "rgb": {
+          "r": 190,
+          "g": 214,
+          "b": 206
+        },
+        "hex": "#BED6CE",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 190,
+          "g": 214,
+          "b": 206,
+          "hex": "#BED6CE"
+        },
+        "tintsOriginal": [
+          {
+            "code": "C",
+            "oz": 5.12
+          },
+          {
+            "code": "E",
+            "oz": 5.66
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "C",
+            "oz": 5.12,
+            "origOz": 5.12,
+            "adjOz": 5.12
+          },
+          {
+            "code": "E",
+            "oz": 5.66,
+            "origOz": 5.66,
+            "adjOz": 5.66
+          }
+        ],
+        "tintCount": 2
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 190,
+            "g": 214,
+            "b": 206
+          },
+          "hex": "#BED6CE",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 5.12
+            },
+            {
+              "code": "E",
+              "oz": 5.66
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 8.717797887081348,
+          "baseCode": "P",
+          "rgb": {
+            "r": 188,
+            "g": 208,
+            "b": 212
+          },
+          "hex": "#BCD0D4",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 2.41
+            },
+            {
+              "code": "C",
+              "oz": 1.91
+            },
+            {
+              "code": "E",
+              "oz": 4.44
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 10.488088481701515,
+          "baseCode": "P",
+          "rgb": {
+            "r": 196,
+            "g": 221,
+            "b": 201
+          },
+          "hex": "#C4DDC9",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.78
+            },
+            {
+              "code": "C",
+              "oz": 4.41
+            },
+            {
+              "code": "DXE",
+              "oz": 1.69
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 12.36931687685298,
+          "baseCode": "P",
+          "rgb": {
+            "r": 202,
+            "g": 214,
+            "b": 209
+          },
+          "hex": "#CAD6D1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 1.72
+            },
+            {
+              "code": "C",
+              "oz": 2.72
+            },
+            {
+              "code": "E",
+              "oz": 2.34
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 13.038404810405298,
+          "baseCode": "P",
+          "rgb": {
+            "r": 195,
+            "g": 222,
+            "b": 197
+          },
+          "hex": "#C3DEC5",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.09
+            },
+            {
+              "code": "C",
+              "oz": 5.91
+            },
+            {
+              "code": "DXE",
+              "oz": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "targetColor": {
+        "rgb": {
+          "r": 0,
+          "g": 124,
+          "b": 104
+        },
+        "hex": "#007C68",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 0,
+          "g": 124,
+          "b": 104,
+          "hex": "#007C68"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 17.97
+          },
+          {
+            "code": "AXX",
+            "oz": 36.97
+          },
+          {
+            "code": "DXE",
+            "oz": 36.75
+          },
+          {
+            "code": "E",
+            "oz": 39.12
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 17.97,
+            "origOz": 17.97,
+            "adjOz": 17.97
+          },
+          {
+            "code": "AXX",
+            "oz": 36.97,
+            "origOz": 36.97,
+            "adjOz": 36.97
+          },
+          {
+            "code": "DXE",
+            "oz": 36.75,
+            "origOz": 36.75,
+            "adjOz": 36.75
+          },
+          {
+            "code": "E",
+            "oz": 39.12,
+            "origOz": 39.12,
+            "adjOz": 39.12
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 0,
+            "g": 124,
+            "b": 104
+          },
+          "hex": "#007C68",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 17.97
+            },
+            {
+              "code": "AXX",
+              "oz": 36.97
+            },
+            {
+              "code": "DXE",
+              "oz": 36.75
+            },
+            {
+              "code": "E",
+              "oz": 39.12
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 10.770329614269007,
+          "baseCode": "A",
+          "rgb": {
+            "r": 0,
+            "g": 114,
+            "b": 108
+          },
+          "hex": "#00726C",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 17.28
+            },
+            {
+              "code": "C",
+              "oz": 4.37
+            },
+            {
+              "code": "DXE",
+              "oz": 32.87
+            },
+            {
+              "code": "E",
+              "oz": 23.47
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 13.45362404707371,
+          "baseCode": "A",
+          "rgb": {
+            "r": 0,
+            "g": 114,
+            "b": 113
+          },
+          "hex": "#007271",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 16.62
+            },
+            {
+              "code": "C",
+              "oz": 0.41
+            },
+            {
+              "code": "DXE",
+              "oz": 34.47
+            },
+            {
+              "code": "E",
+              "oz": 26.59
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 14.212670403551895,
+          "baseCode": "A",
+          "rgb": {
+            "r": 0,
+            "g": 135,
+            "b": 113
+          },
+          "hex": "#008771",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 29.56
+            },
+            {
+              "code": "C",
+              "oz": 6.25
+            },
+            {
+              "code": "DXE",
+              "oz": 40.31
+            },
+            {
+              "code": "E",
+              "oz": 2.22
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 23.853720883753127,
+          "baseCode": "A",
+          "rgb": {
+            "r": 0,
+            "g": 144,
+            "b": 117
+          },
+          "hex": "#009075",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 30.47
+            },
+            {
+              "code": "C",
+              "oz": 2.84
+            },
+            {
+              "code": "DXE",
+              "oz": 36.59
+            },
+            {
+              "code": "BVE",
+              "oz": 6.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "targetColor": {
+        "rgb": {
+          "r": 0,
+          "g": 182,
+          "b": 161
+        },
+        "hex": "#00B6A1",
+        "bucket": "verdes"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "M",
+        "sourceColor": {
+          "r": 0,
+          "g": 182,
+          "b": 161,
+          "hex": "#00B6A1"
+        },
+        "tintsOriginal": [
+          {
+            "code": "AXX",
+            "oz": 3.5
+          },
+          {
+            "code": "DXE",
+            "oz": 36.69
+          },
+          {
+            "code": "F",
+            "oz": 0.19
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "AXX",
+            "oz": 3.5,
+            "origOz": 3.5,
+            "adjOz": 3.5
+          },
+          {
+            "code": "DXE",
+            "oz": 36.69,
+            "origOz": 36.69,
+            "adjOz": 36.69
+          },
+          {
+            "code": "F",
+            "oz": 0.19,
+            "origOz": 0.19,
+            "adjOz": 0.19
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "M",
+          "rgb": {
+            "r": 0,
+            "g": 182,
+            "b": 161
+          },
+          "hex": "#00B6A1",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 3.5
+            },
+            {
+              "code": "DXE",
+              "oz": 36.69
+            },
+            {
+              "code": "F",
+              "oz": 0.19
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 16.278820596099706,
+          "baseCode": "M",
+          "rgb": {
+            "r": 0,
+            "g": 166,
+            "b": 164
+          },
+          "hex": "#00A6A4",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 40.53
+            },
+            {
+              "code": "E",
+              "oz": 25.03
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 28.653097563788805,
+          "baseCode": "M",
+          "rgb": {
+            "r": 9,
+            "g": 166,
+            "b": 183
+          },
+          "hex": "#09A6B7",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.31
+            },
+            {
+              "code": "DXE",
+              "oz": 18.12
+            },
+            {
+              "code": "E",
+              "oz": 40.06
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 40.3732584763727,
+          "baseCode": "M",
+          "rgb": {
+            "r": 39,
+            "g": 179,
+            "b": 151
+          },
+          "hex": "#27B397",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 16.44
+            },
+            {
+              "code": "DXE",
+              "oz": 33.41
+            },
+            {
+              "code": "REE",
+              "oz": 0.59
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 43.37049688440288,
+          "baseCode": "M",
+          "rgb": {
+            "r": 42,
+            "g": 188,
+            "b": 170
+          },
+          "hex": "#2ABCAA",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 1.56
+            },
+            {
+              "code": "DXE",
+              "oz": 26.47
+            },
+            {
+              "code": "F",
+              "oz": 0.31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "targetColor": {
+        "rgb": {
+          "r": 48,
+          "g": 94,
+          "b": 99
+        },
+        "hex": "#305E63",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 48,
+          "g": 94,
+          "b": 99,
+          "hex": "#305E63"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 8.62
+          },
+          {
+            "code": "DXE",
+            "oz": 11.97
+          },
+          {
+            "code": "E",
+            "oz": 26.75
+          },
+          {
+            "code": "L",
+            "oz": 29.66
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 8.62,
+            "origOz": 8.62,
+            "adjOz": 8.62
+          },
+          {
+            "code": "DXE",
+            "oz": 11.97,
+            "origOz": 11.97,
+            "adjOz": 11.97
+          },
+          {
+            "code": "E",
+            "oz": 26.75,
+            "origOz": 26.75,
+            "adjOz": 26.75
+          },
+          {
+            "code": "L",
+            "oz": 29.66,
+            "origOz": 29.66,
+            "adjOz": 29.66
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 48,
+            "g": 94,
+            "b": 99
+          },
+          "hex": "#305E63",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 8.62
+            },
+            {
+              "code": "DXE",
+              "oz": 11.97
+            },
+            {
+              "code": "E",
+              "oz": 26.75
+            },
+            {
+              "code": "L",
+              "oz": 29.66
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 9.273618495495704,
+          "baseCode": "A",
+          "rgb": {
+            "r": 55,
+            "g": 100,
+            "b": 100
+          },
+          "hex": "#376464",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 22.56
+            },
+            {
+              "code": "DXE",
+              "oz": 21.59
+            },
+            {
+              "code": "E",
+              "oz": 31.22
+            },
+            {
+              "code": "L",
+              "oz": 69.66
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 18.49324200890693,
+          "baseCode": "A",
+          "rgb": {
+            "r": 62,
+            "g": 99,
+            "b": 110
+          },
+          "hex": "#3E636E",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 13.5
+            },
+            {
+              "code": "B",
+              "oz": 5.81
+            },
+            {
+              "code": "C",
+              "oz": 8.37
+            },
+            {
+              "code": "E",
+              "oz": 48.75
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 21.118712081942874,
+          "baseCode": "A",
+          "rgb": {
+            "r": 37,
+            "g": 112,
+            "b": 100
+          },
+          "hex": "#257064",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 18.75
+            },
+            {
+              "code": "C",
+              "oz": 17
+            },
+            {
+              "code": "DXE",
+              "oz": 31.69
+            },
+            {
+              "code": "E",
+              "oz": 30.5
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.748563170931547,
+          "baseCode": "A",
+          "rgb": {
+            "r": 68,
+            "g": 97,
+            "b": 107
+          },
+          "hex": "#44616B",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 10.22
+            },
+            {
+              "code": "E",
+              "oz": 28.31
+            },
+            {
+              "code": "L",
+              "oz": 37.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "targetColor": {
+        "rgb": {
+          "r": 149,
+          "g": 197,
+          "b": 198
+        },
+        "hex": "#95C5C6",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 149,
+          "g": 197,
+          "b": 198,
+          "hex": "#95C5C6"
+        },
+        "tintsOriginal": [
+          {
+            "code": "DXE",
+            "oz": 4.53
+          },
+          {
+            "code": "E",
+            "oz": 6.34
+          },
+          {
+            "code": "L",
+            "oz": 16.94
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "DXE",
+            "oz": 4.53,
+            "origOz": 4.53,
+            "adjOz": 4.53
+          },
+          {
+            "code": "E",
+            "oz": 6.34,
+            "origOz": 6.34,
+            "adjOz": 6.34
+          },
+          {
+            "code": "L",
+            "oz": 16.94,
+            "origOz": 16.94,
+            "adjOz": 16.94
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 149,
+            "g": 197,
+            "b": 198
+          },
+          "hex": "#95C5C6",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 4.53
+            },
+            {
+              "code": "E",
+              "oz": 6.34
+            },
+            {
+              "code": "L",
+              "oz": 16.94
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 19.339079605813716,
+          "baseCode": "P",
+          "rgb": {
+            "r": 166,
+            "g": 191,
+            "b": 205
+          },
+          "hex": "#A6BFCD",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 6.34
+            },
+            {
+              "code": "C",
+              "oz": 0.94
+            },
+            {
+              "code": "E",
+              "oz": 8.94
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 20.12461179749811,
+          "baseCode": "P",
+          "rgb": {
+            "r": 159,
+            "g": 190,
+            "b": 214
+          },
+          "hex": "#9FBED6",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 4.56
+            },
+            {
+              "code": "E",
+              "oz": 12.19
+            },
+            {
+              "code": "ZS",
+              "oz": 0.84
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 20.12461179749811,
+          "baseCode": "P",
+          "rgb": {
+            "r": 159,
+            "g": 180,
+            "b": 194
+          },
+          "hex": "#9FB4C2",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 12.31
+            },
+            {
+              "code": "C",
+              "oz": 1.06
+            },
+            {
+              "code": "E",
+              "oz": 10
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.863211109075447,
+          "baseCode": "P",
+          "rgb": {
+            "r": 168,
+            "g": 188,
+            "b": 204
+          },
+          "hex": "#A8BCCC",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 8.06
+            },
+            {
+              "code": "E",
+              "oz": 7.5
+            },
+            {
+              "code": "BS",
+              "oz": 0.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "targetColor": {
+        "rgb": {
+          "r": 65,
+          "g": 86,
+          "b": 87
+        },
+        "hex": "#415657",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 65,
+          "g": 86,
+          "b": 87,
+          "hex": "#415657"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 10
+          },
+          {
+            "code": "B",
+            "oz": 22.87
+          },
+          {
+            "code": "C",
+            "oz": 26.44
+          },
+          {
+            "code": "E",
+            "oz": 84.72
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 10,
+            "origOz": 10,
+            "adjOz": 10
+          },
+          {
+            "code": "B",
+            "oz": 22.87,
+            "origOz": 22.87,
+            "adjOz": 22.87
+          },
+          {
+            "code": "C",
+            "oz": 26.44,
+            "origOz": 26.44,
+            "adjOz": 26.44
+          },
+          {
+            "code": "E",
+            "oz": 84.72,
+            "origOz": 84.72,
+            "adjOz": 84.72
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 65,
+            "g": 86,
+            "b": 87
+          },
+          "hex": "#415657",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 10
+            },
+            {
+              "code": "B",
+              "oz": 22.87
+            },
+            {
+              "code": "C",
+              "oz": 26.44
+            },
+            {
+              "code": "E",
+              "oz": 84.72
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 13.74772708486752,
+          "baseCode": "A",
+          "rgb": {
+            "r": 61,
+            "g": 73,
+            "b": 85
+          },
+          "hex": "#3D4955",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 5.41
+            },
+            {
+              "code": "B",
+              "oz": 22.34
+            },
+            {
+              "code": "E",
+              "oz": 45.94
+            },
+            {
+              "code": "L",
+              "oz": 2.78
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 14.035668847618199,
+          "baseCode": "A",
+          "rgb": {
+            "r": 74,
+            "g": 76,
+            "b": 83
+          },
+          "hex": "#4A4C53",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 9.91
+            },
+            {
+              "code": "E",
+              "oz": 110.66
+            },
+            {
+              "code": "F",
+              "oz": 16.41
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 14.352700094407323,
+          "baseCode": "A",
+          "rgb": {
+            "r": 71,
+            "g": 75,
+            "b": 80
+          },
+          "hex": "#474B50",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 13.59
+            },
+            {
+              "code": "B",
+              "oz": 68.37
+            },
+            {
+              "code": "E",
+              "oz": 8.53
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 16.0312195418814,
+          "baseCode": "A",
+          "rgb": {
+            "r": 71,
+            "g": 75,
+            "b": 77
+          },
+          "hex": "#474B4D",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 4.28
+            },
+            {
+              "code": "B",
+              "oz": 20.78
+            },
+            {
+              "code": "E",
+              "oz": 14.16
+            },
+            {
+              "code": "L",
+              "oz": 48.66
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "targetColor": {
+        "rgb": {
+          "r": 62,
+          "g": 99,
+          "b": 110
+        },
+        "hex": "#3E636E",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 62,
+          "g": 99,
+          "b": 110,
+          "hex": "#3E636E"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 13.5
+          },
+          {
+            "code": "B",
+            "oz": 5.81
+          },
+          {
+            "code": "C",
+            "oz": 8.37
+          },
+          {
+            "code": "E",
+            "oz": 48.75
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 13.5,
+            "origOz": 13.5,
+            "adjOz": 13.5
+          },
+          {
+            "code": "B",
+            "oz": 5.81,
+            "origOz": 5.81,
+            "adjOz": 5.81
+          },
+          {
+            "code": "C",
+            "oz": 8.37,
+            "origOz": 8.37,
+            "adjOz": 8.37
+          },
+          {
+            "code": "E",
+            "oz": 48.75,
+            "origOz": 48.75,
+            "adjOz": 48.75
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 62,
+            "g": 99,
+            "b": 110
+          },
+          "hex": "#3E636E",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 13.5
+            },
+            {
+              "code": "B",
+              "oz": 5.81
+            },
+            {
+              "code": "C",
+              "oz": 8.37
+            },
+            {
+              "code": "E",
+              "oz": 48.75
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 7,
+          "baseCode": "A",
+          "rgb": {
+            "r": 68,
+            "g": 97,
+            "b": 107
+          },
+          "hex": "#44616B",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 10.22
+            },
+            {
+              "code": "E",
+              "oz": 28.31
+            },
+            {
+              "code": "L",
+              "oz": 37.94
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 10.295630140987,
+          "baseCode": "A",
+          "rgb": {
+            "r": 66,
+            "g": 102,
+            "b": 119
+          },
+          "hex": "#426677",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 19.06
+            },
+            {
+              "code": "B",
+              "oz": 9.94
+            },
+            {
+              "code": "C",
+              "oz": 4.12
+            },
+            {
+              "code": "E",
+              "oz": 43.34
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 12.24744871391589,
+          "baseCode": "A",
+          "rgb": {
+            "r": 55,
+            "g": 100,
+            "b": 100
+          },
+          "hex": "#376464",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 22.56
+            },
+            {
+              "code": "DXE",
+              "oz": 21.59
+            },
+            {
+              "code": "E",
+              "oz": 31.22
+            },
+            {
+              "code": "L",
+              "oz": 69.66
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 17.832554500127006,
+          "baseCode": "A",
+          "rgb": {
+            "r": 79,
+            "g": 97,
+            "b": 115
+          },
+          "hex": "#4F6173",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 25.47
+            },
+            {
+              "code": "B",
+              "oz": 23.09
+            },
+            {
+              "code": "E",
+              "oz": 26.66
+            },
+            {
+              "code": "BS",
+              "oz": 1.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "targetColor": {
+        "rgb": {
+          "r": 89,
+          "g": 141,
+          "b": 157
+        },
+        "hex": "#598D9D",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 89,
+          "g": 141,
+          "b": 157,
+          "hex": "#598D9D"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 59.75
+          },
+          {
+            "code": "B",
+            "oz": 3.25
+          },
+          {
+            "code": "C",
+            "oz": 5.22
+          },
+          {
+            "code": "E",
+            "oz": 33.34
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 59.75,
+            "origOz": 59.75,
+            "adjOz": 59.75
+          },
+          {
+            "code": "B",
+            "oz": 3.25,
+            "origOz": 3.25,
+            "adjOz": 3.25
+          },
+          {
+            "code": "C",
+            "oz": 5.22,
+            "origOz": 5.22,
+            "adjOz": 5.22
+          },
+          {
+            "code": "E",
+            "oz": 33.34,
+            "origOz": 33.34,
+            "adjOz": 33.34
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 89,
+            "g": 141,
+            "b": 157
+          },
+          "hex": "#598D9D",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 59.75
+            },
+            {
+              "code": "B",
+              "oz": 3.25
+            },
+            {
+              "code": "C",
+              "oz": 5.22
+            },
+            {
+              "code": "E",
+              "oz": 33.34
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 16.401219466856727,
+          "baseCode": "A",
+          "rgb": {
+            "r": 86,
+            "g": 127,
+            "b": 149
+          },
+          "hex": "#567F95",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 33.16
+            },
+            {
+              "code": "E",
+              "oz": 26.59
+            },
+            {
+              "code": "F",
+              "oz": 0.84
+            },
+            {
+              "code": "L",
+              "oz": 15.78
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 17.26267650163207,
+          "baseCode": "M",
+          "rgb": {
+            "r": 86,
+            "g": 124,
+            "b": 157
+          },
+          "hex": "#567C9D",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 28.44
+            },
+            {
+              "code": "BS",
+              "oz": 8.47
+            },
+            {
+              "code": "ZS",
+              "oz": 36.44
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 19,
+          "baseCode": "M",
+          "rgb": {
+            "r": 95,
+            "g": 126,
+            "b": 167
+          },
+          "hex": "#5F7EA7",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 14.47
+            },
+            {
+              "code": "E",
+              "oz": 32.16
+            },
+            {
+              "code": "BS",
+              "oz": 26.06
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 19.339079605813716,
+          "baseCode": "M",
+          "rgb": {
+            "r": 96,
+            "g": 159,
+            "b": 158
+          },
+          "hex": "#609F9E",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 17.31
+            },
+            {
+              "code": "E",
+              "oz": 13
+            },
+            {
+              "code": "F",
+              "oz": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "targetColor": {
+        "rgb": {
+          "r": 111,
+          "g": 158,
+          "b": 174
+        },
+        "hex": "#6F9EAE",
+        "bucket": "azules"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 111,
+          "g": 158,
+          "b": 174,
+          "hex": "#6F9EAE"
+        },
+        "tintsOriginal": [
+          {
+            "code": "DXE",
+            "oz": 25.47
+          },
+          {
+            "code": "REE",
+            "oz": 2.41
+          },
+          {
+            "code": "BS",
+            "oz": 11.75
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "DXE",
+            "oz": 25.47,
+            "origOz": 25.47,
+            "adjOz": 25.47
+          },
+          {
+            "code": "REE",
+            "oz": 2.41,
+            "origOz": 2.41,
+            "adjOz": 2.41
+          },
+          {
+            "code": "BS",
+            "oz": 11.75,
+            "origOz": 11.75,
+            "adjOz": 11.75
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 111,
+            "g": 158,
+            "b": 174
+          },
+          "hex": "#6F9EAE",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 25.47
+            },
+            {
+              "code": "REE",
+              "oz": 2.41
+            },
+            {
+              "code": "BS",
+              "oz": 11.75
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 4.58257569495584,
+          "baseCode": "M",
+          "rgb": {
+            "r": 112,
+            "g": 154,
+            "b": 176
+          },
+          "hex": "#709AB0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 13.03
+            },
+            {
+              "code": "C",
+              "oz": 2.25
+            },
+            {
+              "code": "E",
+              "oz": 29.62
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 7.280109889280518,
+          "baseCode": "M",
+          "rgb": {
+            "r": 117,
+            "g": 154,
+            "b": 173
+          },
+          "hex": "#759AAD",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 15.31
+            },
+            {
+              "code": "C",
+              "oz": 2
+            },
+            {
+              "code": "E",
+              "oz": 24.62
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 17.378147196982766,
+          "baseCode": "M",
+          "rgb": {
+            "r": 125,
+            "g": 153,
+            "b": 165
+          },
+          "hex": "#7D99A5",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 17.53
+            },
+            {
+              "code": "C",
+              "oz": 4.66
+            },
+            {
+              "code": "E",
+              "oz": 19.09
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 21.95449840010015,
+          "baseCode": "M",
+          "rgb": {
+            "r": 96,
+            "g": 159,
+            "b": 158
+          },
+          "hex": "#609F9E",
+          "tints": [
+            {
+              "code": "DXE",
+              "oz": 17.31
+            },
+            {
+              "code": "E",
+              "oz": 13
+            },
+            {
+              "code": "F",
+              "oz": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "targetColor": {
+        "rgb": {
+          "r": 178,
+          "g": 196,
+          "b": 192
+        },
+        "hex": "#B2C4C0",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 178,
+          "g": 196,
+          "b": 192,
+          "hex": "#B2C4C0"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 3.12
+          },
+          {
+            "code": "C",
+            "oz": 7.31
+          },
+          {
+            "code": "E",
+            "oz": 7.75
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 3.12,
+            "origOz": 3.12,
+            "adjOz": 3.12
+          },
+          {
+            "code": "C",
+            "oz": 7.31,
+            "origOz": 7.31,
+            "adjOz": 7.31
+          },
+          {
+            "code": "E",
+            "oz": 7.75,
+            "origOz": 7.75,
+            "adjOz": 7.75
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 178,
+            "g": 196,
+            "b": 192
+          },
+          "hex": "#B2C4C0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 3.12
+            },
+            {
+              "code": "C",
+              "oz": 7.31
+            },
+            {
+              "code": "E",
+              "oz": 7.75
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 10.344080432788601,
+          "baseCode": "P",
+          "rgb": {
+            "r": 187,
+            "g": 191,
+            "b": 193
+          },
+          "hex": "#BBBFC1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 8.91
+            },
+            {
+              "code": "E",
+              "oz": 0.56
+            },
+            {
+              "code": "L",
+              "oz": 10.28
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 12.206555615733702,
+          "baseCode": "P",
+          "rgb": {
+            "r": 187,
+            "g": 188,
+            "b": 190
+          },
+          "hex": "#BBBCBE",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 11.22
+            },
+            {
+              "code": "C",
+              "oz": 1.16
+            },
+            {
+              "code": "F",
+              "oz": 0.66
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 14.035668847618199,
+          "baseCode": "P",
+          "rgb": {
+            "r": 188,
+            "g": 187,
+            "b": 188
+          },
+          "hex": "#BCBBBC",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 11.28
+            },
+            {
+              "code": "C",
+              "oz": 1.53
+            },
+            {
+              "code": "F",
+              "oz": 0.75
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 17.204650534085253,
+          "baseCode": "P",
+          "rgb": {
+            "r": 178,
+            "g": 210,
+            "b": 182
+          },
+          "hex": "#B2D2B6",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 10.16
+            },
+            {
+              "code": "DXE",
+              "oz": 4.16
+            },
+            {
+              "code": "F",
+              "oz": 0.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "targetColor": {
+        "rgb": {
+          "r": 100,
+          "g": 104,
+          "b": 110
+        },
+        "hex": "#64686E",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 100,
+          "g": 104,
+          "b": 110,
+          "hex": "#64686E"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 38.62
+          },
+          {
+            "code": "B",
+            "oz": 37.5
+          },
+          {
+            "code": "E",
+            "oz": 2.9
+          },
+          {
+            "code": "F",
+            "oz": 1.19
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 38.62,
+            "origOz": 38.62,
+            "adjOz": 38.62
+          },
+          {
+            "code": "B",
+            "oz": 37.5,
+            "origOz": 37.5,
+            "adjOz": 37.5
+          },
+          {
+            "code": "E",
+            "oz": 2.9,
+            "origOz": 2.9,
+            "adjOz": 2.9
+          },
+          {
+            "code": "F",
+            "oz": 1.19,
+            "origOz": 1.19,
+            "adjOz": 1.19
+          }
+        ],
+        "tintCount": 4
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 100,
+            "g": 104,
+            "b": 110
+          },
+          "hex": "#64686E",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 38.62
+            },
+            {
+              "code": "B",
+              "oz": 37.5
+            },
+            {
+              "code": "E",
+              "oz": 2.9
+            },
+            {
+              "code": "F",
+              "oz": 1.19
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 5.477225575051661,
+          "baseCode": "M",
+          "rgb": {
+            "r": 105,
+            "g": 102,
+            "b": 111
+          },
+          "hex": "#69666F",
+          "tints": [
+            {
+              "code": "F",
+              "oz": 24.28
+            },
+            {
+              "code": "REE",
+              "oz": 19.91
+            },
+            {
+              "code": "RS",
+              "oz": 19.97
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 5.916079783099616,
+          "baseCode": "A",
+          "rgb": {
+            "r": 97,
+            "g": 103,
+            "b": 105
+          },
+          "hex": "#616769",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 33.69
+            },
+            {
+              "code": "B",
+              "oz": 39.97
+            },
+            {
+              "code": "C",
+              "oz": 2.81
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 6.164414002968976,
+          "baseCode": "A",
+          "rgb": {
+            "r": 105,
+            "g": 107,
+            "b": 108
+          },
+          "hex": "#696B6C",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 53.97
+            },
+            {
+              "code": "B",
+              "oz": 41.97
+            },
+            {
+              "code": "L",
+              "oz": 48.06
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 7.615773105863909,
+          "baseCode": "M",
+          "rgb": {
+            "r": 107,
+            "g": 101,
+            "b": 110
+          },
+          "hex": "#6B656E",
+          "tints": [
+            {
+              "code": "F",
+              "oz": 23.03
+            },
+            {
+              "code": "REE",
+              "oz": 23.12
+            },
+            {
+              "code": "RS",
+              "oz": 18.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "targetColor": {
+        "rgb": {
+          "r": 137,
+          "g": 142,
+          "b": 148
+        },
+        "hex": "#898E94",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "M",
+        "sourceColor": {
+          "r": 137,
+          "g": 142,
+          "b": 148,
+          "hex": "#898E94"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 35.44
+          },
+          {
+            "code": "E",
+            "oz": 2.22
+          },
+          {
+            "code": "F",
+            "oz": 1.72
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 35.44,
+            "origOz": 35.44,
+            "adjOz": 35.44
+          },
+          {
+            "code": "E",
+            "oz": 2.22,
+            "origOz": 2.22,
+            "adjOz": 2.22
+          },
+          {
+            "code": "F",
+            "oz": 1.72,
+            "origOz": 1.72,
+            "adjOz": 1.72
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "M",
+          "rgb": {
+            "r": 137,
+            "g": 142,
+            "b": 148
+          },
+          "hex": "#898E94",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 35.44
+            },
+            {
+              "code": "E",
+              "oz": 2.22
+            },
+            {
+              "code": "F",
+              "oz": 1.72
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 4.123105625617661,
+          "baseCode": "M",
+          "rgb": {
+            "r": 138,
+            "g": 146,
+            "b": 148
+          },
+          "hex": "#8A9294",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 36.38
+            },
+            {
+              "code": "C",
+              "oz": 3.75
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 4.242640687119285,
+          "baseCode": "M",
+          "rgb": {
+            "r": 140,
+            "g": 145,
+            "b": 148
+          },
+          "hex": "#8C9194",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 34.69
+            },
+            {
+              "code": "C",
+              "oz": 1.41
+            },
+            {
+              "code": "F",
+              "oz": 1.19
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 5.0990195135927845,
+          "baseCode": "M",
+          "rgb": {
+            "r": 140,
+            "g": 138,
+            "b": 149
+          },
+          "hex": "#8C8A95",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 35.72
+            },
+            {
+              "code": "F",
+              "oz": 1.03
+            },
+            {
+              "code": "BS",
+              "oz": 4.62
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 6.6332495807108,
+          "baseCode": "M",
+          "rgb": {
+            "r": 143,
+            "g": 144,
+            "b": 146
+          },
+          "hex": "#8F9092",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 32.37
+            },
+            {
+              "code": "C",
+              "oz": 1.66
+            },
+            {
+              "code": "F",
+              "oz": 2.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "targetColor": {
+        "rgb": {
+          "r": 175,
+          "g": 179,
+          "b": 184
+        },
+        "hex": "#AFB3B8",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 175,
+          "g": 179,
+          "b": 184,
+          "hex": "#AFB3B8"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 15.94
+          },
+          {
+            "code": "E",
+            "oz": 0.44
+          },
+          {
+            "code": "L",
+            "oz": 9.62
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 15.94,
+            "origOz": 15.94,
+            "adjOz": 15.94
+          },
+          {
+            "code": "E",
+            "oz": 0.44,
+            "origOz": 0.44,
+            "adjOz": 0.44
+          },
+          {
+            "code": "L",
+            "oz": 9.62,
+            "origOz": 9.62,
+            "adjOz": 9.62
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 175,
+            "g": 179,
+            "b": 184
+          },
+          "hex": "#AFB3B8",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 15.94
+            },
+            {
+              "code": "E",
+              "oz": 0.44
+            },
+            {
+              "code": "L",
+              "oz": 9.62
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 6.164414002968976,
+          "baseCode": "M",
+          "rgb": {
+            "r": 174,
+            "g": 178,
+            "b": 178
+          },
+          "hex": "#AEB2B2",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 10.16
+            },
+            {
+              "code": "C",
+              "oz": 1.09
+            },
+            {
+              "code": "L",
+              "oz": 6.34
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 11.661903789690601,
+          "baseCode": "P",
+          "rgb": {
+            "r": 175,
+            "g": 173,
+            "b": 174
+          },
+          "hex": "#AFADAE",
+          "tints": [
+            {
+              "code": "E",
+              "oz": 10.78
+            },
+            {
+              "code": "F",
+              "oz": 4.37
+            },
+            {
+              "code": "L",
+              "oz": 23.09
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 14.628738838327793,
+          "baseCode": "P",
+          "rgb": {
+            "r": 189,
+            "g": 176,
+            "b": 187
+          },
+          "hex": "#BDB0BB",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 10.56
+            },
+            {
+              "code": "C",
+              "oz": 3.5
+            },
+            {
+              "code": "BS",
+              "oz": 4.81
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 15.0996688705415,
+          "baseCode": "P",
+          "rgb": {
+            "r": 171,
+            "g": 183,
+            "b": 170
+          },
+          "hex": "#ABB7AA",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 7.03
+            },
+            {
+              "code": "C",
+              "oz": 17.84
+            },
+            {
+              "code": "E",
+              "oz": 9.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "targetColor": {
+        "rgb": {
+          "r": 187,
+          "g": 191,
+          "b": 193
+        },
+        "hex": "#BBBFC1",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 187,
+          "g": 191,
+          "b": 193,
+          "hex": "#BBBFC1"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 8.91
+          },
+          {
+            "code": "E",
+            "oz": 0.56
+          },
+          {
+            "code": "L",
+            "oz": 10.28
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 8.91,
+            "origOz": 8.91,
+            "adjOz": 8.91
+          },
+          {
+            "code": "E",
+            "oz": 0.56,
+            "origOz": 0.56,
+            "adjOz": 0.56
+          },
+          {
+            "code": "L",
+            "oz": 10.28,
+            "origOz": 10.28,
+            "adjOz": 10.28
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 187,
+            "g": 191,
+            "b": 193
+          },
+          "hex": "#BBBFC1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 8.91
+            },
+            {
+              "code": "E",
+              "oz": 0.56
+            },
+            {
+              "code": "L",
+              "oz": 10.28
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 4.242640687119285,
+          "baseCode": "P",
+          "rgb": {
+            "r": 187,
+            "g": 188,
+            "b": 190
+          },
+          "hex": "#BBBCBE",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 11.22
+            },
+            {
+              "code": "C",
+              "oz": 1.16
+            },
+            {
+              "code": "F",
+              "oz": 0.66
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 6.48074069840786,
+          "baseCode": "P",
+          "rgb": {
+            "r": 188,
+            "g": 187,
+            "b": 188
+          },
+          "hex": "#BCBBBC",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 11.28
+            },
+            {
+              "code": "C",
+              "oz": 1.53
+            },
+            {
+              "code": "F",
+              "oz": 0.75
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 9.433981132056603,
+          "baseCode": "M",
+          "rgb": {
+            "r": 191,
+            "g": 188,
+            "b": 201
+          },
+          "hex": "#BFBCC9",
+          "tints": [
+            {
+              "code": "E",
+              "oz": 2.81
+            },
+            {
+              "code": "BS",
+              "oz": 1.97
+            },
+            {
+              "code": "L",
+              "oz": 10.34
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 10.344080432788601,
+          "baseCode": "P",
+          "rgb": {
+            "r": 178,
+            "g": 196,
+            "b": 192
+          },
+          "hex": "#B2C4C0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 3.12
+            },
+            {
+              "code": "C",
+              "oz": 7.31
+            },
+            {
+              "code": "E",
+              "oz": 7.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "targetColor": {
+        "rgb": {
+          "r": 116,
+          "g": 116,
+          "b": 113
+        },
+        "hex": "#747471",
+        "bucket": "grises_medios"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "A",
+        "sourceColor": {
+          "r": 116,
+          "g": 116,
+          "b": 113,
+          "hex": "#747471"
+        },
+        "tintsOriginal": [
+          {
+            "code": "KX",
+            "oz": 29.84
+          },
+          {
+            "code": "B",
+            "oz": 13.59
+          },
+          {
+            "code": "L",
+            "oz": 39.06
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "KX",
+            "oz": 29.84,
+            "origOz": 29.84,
+            "adjOz": 29.84
+          },
+          {
+            "code": "B",
+            "oz": 13.59,
+            "origOz": 13.59,
+            "adjOz": 13.59
+          },
+          {
+            "code": "L",
+            "oz": 39.06,
+            "origOz": 39.06,
+            "adjOz": 39.06
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "A",
+          "rgb": {
+            "r": 116,
+            "g": 116,
+            "b": 113
+          },
+          "hex": "#747471",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 29.84
+            },
+            {
+              "code": "B",
+              "oz": 13.59
+            },
+            {
+              "code": "L",
+              "oz": 39.06
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 3.7416573867739413,
+          "baseCode": "A",
+          "rgb": {
+            "r": 114,
+            "g": 115,
+            "b": 116
+          },
+          "hex": "#727374",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 59.78
+            },
+            {
+              "code": "B",
+              "oz": 38.81
+            },
+            {
+              "code": "C",
+              "oz": 2.47
+            },
+            {
+              "code": "F",
+              "oz": 1.75
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 7.0710678118654755,
+          "baseCode": "A",
+          "rgb": {
+            "r": 111,
+            "g": 113,
+            "b": 117
+          },
+          "hex": "#6F7175",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 56.97
+            },
+            {
+              "code": "B",
+              "oz": 38.66
+            },
+            {
+              "code": "E",
+              "oz": 1.53
+            },
+            {
+              "code": "F",
+              "oz": 1.81
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 7.280109889280518,
+          "baseCode": "A",
+          "rgb": {
+            "r": 122,
+            "g": 117,
+            "b": 117
+          },
+          "hex": "#7A7575",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 37.16
+            },
+            {
+              "code": "E",
+              "oz": 14.94
+            },
+            {
+              "code": "F",
+              "oz": 5.41
+            },
+            {
+              "code": "L",
+              "oz": 31.66
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 7.280109889280518,
+          "baseCode": "A",
+          "rgb": {
+            "r": 116,
+            "g": 118,
+            "b": 120
+          },
+          "hex": "#747678",
+          "tints": [
+            {
+              "code": "KX",
+              "oz": 59.59
+            },
+            {
+              "code": "B",
+              "oz": 34.91
+            },
+            {
+              "code": "C",
+              "oz": 2.5
+            },
+            {
+              "code": "F",
+              "oz": 1.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "targetColor": {
+        "rgb": {
+          "r": 215,
+          "g": 231,
+          "b": 225
+        },
+        "hex": "#D7E7E1",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 215,
+          "g": 231,
+          "b": 225,
+          "hex": "#D7E7E1"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 0.78
+          },
+          {
+            "code": "DXE",
+            "oz": 0.41
+          },
+          {
+            "code": "BVE",
+            "oz": 0.69
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 0.78,
+            "origOz": 0.78,
+            "adjOz": 0.78
+          },
+          {
+            "code": "DXE",
+            "oz": 0.41,
+            "origOz": 0.41,
+            "adjOz": 0.41
+          },
+          {
+            "code": "BVE",
+            "oz": 0.69,
+            "origOz": 0.69,
+            "adjOz": 0.69
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 215,
+            "g": 231,
+            "b": 225
+          },
+          "hex": "#D7E7E1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.78
+            },
+            {
+              "code": "DXE",
+              "oz": 0.41
+            },
+            {
+              "code": "BVE",
+              "oz": 0.69
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 4.69041575982343,
+          "baseCode": "P",
+          "rgb": {
+            "r": 218,
+            "g": 233,
+            "b": 228
+          },
+          "hex": "#DAE9E4",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.78
+            },
+            {
+              "code": "DXE",
+              "oz": 0.22
+            },
+            {
+              "code": "E",
+              "oz": 0.75
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 5.477225575051661,
+          "baseCode": "P",
+          "rgb": {
+            "r": 217,
+            "g": 226,
+            "b": 224
+          },
+          "hex": "#D9E2E0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.53
+            },
+            {
+              "code": "C",
+              "oz": 1
+            },
+            {
+              "code": "E",
+              "oz": 1.16
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 5.744562646538029,
+          "baseCode": "P",
+          "rgb": {
+            "r": 216,
+            "g": 227,
+            "b": 221
+          },
+          "hex": "#D8E3DD",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.09
+            },
+            {
+              "code": "C",
+              "oz": 1.72
+            },
+            {
+              "code": "E",
+              "oz": 1.56
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 6,
+          "baseCode": "P",
+          "rgb": {
+            "r": 211,
+            "g": 235,
+            "b": 223
+          },
+          "hex": "#D3EBDF",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.31
+            },
+            {
+              "code": "AXX",
+              "oz": 1.41
+            },
+            {
+              "code": "DXE",
+              "oz": 0.66
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "targetColor": {
+        "rgb": {
+          "r": 223,
+          "g": 241,
+          "b": 233
+        },
+        "hex": "#DFF1E9",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 223,
+          "g": 241,
+          "b": 233,
+          "hex": "#DFF1E9"
+        },
+        "tintsOriginal": [
+          {
+            "code": "AXX",
+            "oz": 0.53
+          },
+          {
+            "code": "DXE",
+            "oz": 0.34
+          },
+          {
+            "code": "BS",
+            "oz": 0.03
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "AXX",
+            "oz": 0.53,
+            "origOz": 0.53,
+            "adjOz": 0.53
+          },
+          {
+            "code": "DXE",
+            "oz": 0.34,
+            "origOz": 0.34,
+            "adjOz": 0.34
+          },
+          {
+            "code": "BS",
+            "oz": 0.03,
+            "origOz": 0.03,
+            "adjOz": 0.03
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 223,
+            "g": 241,
+            "b": 233
+          },
+          "hex": "#DFF1E9",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 0.53
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            },
+            {
+              "code": "BS",
+              "oz": 0.03
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 1,
+          "baseCode": "P",
+          "rgb": {
+            "r": 223,
+            "g": 241,
+            "b": 232
+          },
+          "hex": "#DFF1E8",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 0.44
+            },
+            {
+              "code": "C",
+              "oz": 0.12
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 3.7416573867739413,
+          "baseCode": "P",
+          "rgb": {
+            "r": 224,
+            "g": 238,
+            "b": 235
+          },
+          "hex": "#E0EEEB",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.25
+            },
+            {
+              "code": "DXE",
+              "oz": 0.16
+            },
+            {
+              "code": "E",
+              "oz": 0.41
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 4.123105625617661,
+          "baseCode": "P",
+          "rgb": {
+            "r": 225,
+            "g": 238,
+            "b": 231
+          },
+          "hex": "#E1EEE7",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.47
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            },
+            {
+              "code": "BS",
+              "oz": 0.06
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 6.708203932499369,
+          "baseCode": "P",
+          "rgb": {
+            "r": 226,
+            "g": 235,
+            "b": 233
+          },
+          "hex": "#E2EBE9",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.09
+            },
+            {
+              "code": "C",
+              "oz": 0.44
+            },
+            {
+              "code": "E",
+              "oz": 0.69
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "targetColor": {
+        "rgb": {
+          "r": 218,
+          "g": 233,
+          "b": 228
+        },
+        "hex": "#DAE9E4",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 218,
+          "g": 233,
+          "b": 228,
+          "hex": "#DAE9E4"
+        },
+        "tintsOriginal": [
+          {
+            "code": "C",
+            "oz": 0.78
+          },
+          {
+            "code": "DXE",
+            "oz": 0.22
+          },
+          {
+            "code": "E",
+            "oz": 0.75
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "C",
+            "oz": 0.78,
+            "origOz": 0.78,
+            "adjOz": 0.78
+          },
+          {
+            "code": "DXE",
+            "oz": 0.22,
+            "origOz": 0.22,
+            "adjOz": 0.22
+          },
+          {
+            "code": "E",
+            "oz": 0.75,
+            "origOz": 0.75,
+            "adjOz": 0.75
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 218,
+            "g": 233,
+            "b": 228
+          },
+          "hex": "#DAE9E4",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.78
+            },
+            {
+              "code": "DXE",
+              "oz": 0.22
+            },
+            {
+              "code": "E",
+              "oz": 0.75
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 4.69041575982343,
+          "baseCode": "P",
+          "rgb": {
+            "r": 215,
+            "g": 231,
+            "b": 225
+          },
+          "hex": "#D7E7E1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.78
+            },
+            {
+              "code": "DXE",
+              "oz": 0.41
+            },
+            {
+              "code": "BVE",
+              "oz": 0.69
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 5.744562646538029,
+          "baseCode": "P",
+          "rgb": {
+            "r": 222,
+            "g": 229,
+            "b": 227
+          },
+          "hex": "#DEE5E3",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.62
+            },
+            {
+              "code": "E",
+              "oz": 1.12
+            },
+            {
+              "code": "F",
+              "oz": 0.12
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 5.916079783099616,
+          "baseCode": "P",
+          "rgb": {
+            "r": 219,
+            "g": 228,
+            "b": 231
+          },
+          "hex": "#DBE4E7",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.19
+            },
+            {
+              "code": "E",
+              "oz": 1.31
+            },
+            {
+              "code": "F",
+              "oz": 0.16
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 6.4031242374328485,
+          "baseCode": "P",
+          "rgb": {
+            "r": 224,
+            "g": 231,
+            "b": 227
+          },
+          "hex": "#E0E7E3",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.59
+            },
+            {
+              "code": "E",
+              "oz": 0.78
+            },
+            {
+              "code": "L",
+              "oz": 1.31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "targetColor": {
+        "rgb": {
+          "r": 225,
+          "g": 238,
+          "b": 231
+        },
+        "hex": "#E1EEE7",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 225,
+          "g": 238,
+          "b": 231,
+          "hex": "#E1EEE7"
+        },
+        "tintsOriginal": [
+          {
+            "code": "C",
+            "oz": 0.47
+          },
+          {
+            "code": "DXE",
+            "oz": 0.34
+          },
+          {
+            "code": "BS",
+            "oz": 0.06
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "C",
+            "oz": 0.47,
+            "origOz": 0.47,
+            "adjOz": 0.47
+          },
+          {
+            "code": "DXE",
+            "oz": 0.34,
+            "origOz": 0.34,
+            "adjOz": 0.34
+          },
+          {
+            "code": "BS",
+            "oz": 0.06,
+            "origOz": 0.06,
+            "adjOz": 0.06
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 225,
+            "g": 238,
+            "b": 231
+          },
+          "hex": "#E1EEE7",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.47
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            },
+            {
+              "code": "BS",
+              "oz": 0.06
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 3.7416573867739413,
+          "baseCode": "P",
+          "rgb": {
+            "r": 223,
+            "g": 241,
+            "b": 232
+          },
+          "hex": "#DFF1E8",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 0.44
+            },
+            {
+              "code": "C",
+              "oz": 0.12
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 3.7416573867739413,
+          "baseCode": "P",
+          "rgb": {
+            "r": 226,
+            "g": 235,
+            "b": 233
+          },
+          "hex": "#E2EBE9",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.09
+            },
+            {
+              "code": "C",
+              "oz": 0.44
+            },
+            {
+              "code": "E",
+              "oz": 0.69
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 4.123105625617661,
+          "baseCode": "P",
+          "rgb": {
+            "r": 223,
+            "g": 241,
+            "b": 233
+          },
+          "hex": "#DFF1E9",
+          "tints": [
+            {
+              "code": "AXX",
+              "oz": 0.53
+            },
+            {
+              "code": "DXE",
+              "oz": 0.34
+            },
+            {
+              "code": "BS",
+              "oz": 0.03
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 4.123105625617661,
+          "baseCode": "P",
+          "rgb": {
+            "r": 224,
+            "g": 238,
+            "b": 235
+          },
+          "hex": "#E0EEEB",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.25
+            },
+            {
+              "code": "DXE",
+              "oz": 0.16
+            },
+            {
+              "code": "E",
+              "oz": 0.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "targetColor": {
+        "rgb": {
+          "r": 202,
+          "g": 214,
+          "b": 209
+        },
+        "hex": "#CAD6D1",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 202,
+          "g": 214,
+          "b": 209,
+          "hex": "#CAD6D1"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 1.72
+          },
+          {
+            "code": "C",
+            "oz": 2.72
+          },
+          {
+            "code": "E",
+            "oz": 2.34
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 1.72,
+            "origOz": 1.72,
+            "adjOz": 1.72
+          },
+          {
+            "code": "C",
+            "oz": 2.72,
+            "origOz": 2.72,
+            "adjOz": 2.72
+          },
+          {
+            "code": "E",
+            "oz": 2.34,
+            "origOz": 2.34,
+            "adjOz": 2.34
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 202,
+            "g": 214,
+            "b": 209
+          },
+          "hex": "#CAD6D1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 1.72
+            },
+            {
+              "code": "C",
+              "oz": 2.72
+            },
+            {
+              "code": "E",
+              "oz": 2.34
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 5.477225575051661,
+          "baseCode": "P",
+          "rgb": {
+            "r": 204,
+            "g": 209,
+            "b": 210
+          },
+          "hex": "#CCD1D2",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 4.12
+            },
+            {
+              "code": "C",
+              "oz": 1.19
+            },
+            {
+              "code": "E",
+              "oz": 0.56
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 8.12403840463596,
+          "baseCode": "P",
+          "rgb": {
+            "r": 203,
+            "g": 206,
+            "b": 208
+          },
+          "hex": "#CBCED0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 4.25
+            },
+            {
+              "code": "E",
+              "oz": 0.19
+            },
+            {
+              "code": "L",
+              "oz": 5.28
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 8.306623862918075,
+          "baseCode": "P",
+          "rgb": {
+            "r": 206,
+            "g": 221,
+            "b": 207
+          },
+          "hex": "#CEDDCF",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 1.25
+            },
+            {
+              "code": "C",
+              "oz": 3.06
+            },
+            {
+              "code": "DXE",
+              "oz": 0.84
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 8.602325267042627,
+          "baseCode": "P",
+          "rgb": {
+            "r": 203,
+            "g": 211,
+            "b": 201
+          },
+          "hex": "#CBD3C9",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 2.15
+            },
+            {
+              "code": "C",
+              "oz": 4.59
+            },
+            {
+              "code": "E",
+              "oz": 2.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "targetColor": {
+        "rgb": {
+          "r": 216,
+          "g": 227,
+          "b": 221
+        },
+        "hex": "#D8E3DD",
+        "bucket": "grises_claros"
+      },
+      "prediction": {
+        "rank": 1,
+        "distance": 0,
+        "error": 0,
+        "errorType": "euclidean_rgb",
+        "isExactMatch": true
+      },
+      "matchedFormula": {
+        "baseCode": "P",
+        "sourceColor": {
+          "r": 216,
+          "g": 227,
+          "b": 221,
+          "hex": "#D8E3DD"
+        },
+        "tintsOriginal": [
+          {
+            "code": "B",
+            "oz": 0.09
+          },
+          {
+            "code": "C",
+            "oz": 1.72
+          },
+          {
+            "code": "E",
+            "oz": 1.56
+          }
+        ],
+        "tintsAdjusted": [
+          {
+            "code": "B",
+            "oz": 0.09,
+            "origOz": 0.09,
+            "adjOz": 0.09
+          },
+          {
+            "code": "C",
+            "oz": 1.72,
+            "origOz": 1.72,
+            "adjOz": 1.72
+          },
+          {
+            "code": "E",
+            "oz": 1.56,
+            "origOz": 1.56,
+            "adjOz": 1.56
+          }
+        ],
+        "tintCount": 3
+      },
+      "top5": [
+        {
+          "rank": 1,
+          "distance": 0,
+          "baseCode": "P",
+          "rgb": {
+            "r": 216,
+            "g": 227,
+            "b": 221
+          },
+          "hex": "#D8E3DD",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.09
+            },
+            {
+              "code": "C",
+              "oz": 1.72
+            },
+            {
+              "code": "E",
+              "oz": 1.56
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "distance": 3.3166247903554,
+          "baseCode": "P",
+          "rgb": {
+            "r": 217,
+            "g": 226,
+            "b": 224
+          },
+          "hex": "#D9E2E0",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.53
+            },
+            {
+              "code": "C",
+              "oz": 1
+            },
+            {
+              "code": "E",
+              "oz": 1.16
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "distance": 5.0990195135927845,
+          "baseCode": "P",
+          "rgb": {
+            "r": 215,
+            "g": 223,
+            "b": 224
+          },
+          "hex": "#D7DFE0",
+          "tints": [
+            {
+              "code": "C",
+              "oz": 0.59
+            },
+            {
+              "code": "E",
+              "oz": 1.78
+            },
+            {
+              "code": "F",
+              "oz": 0.28
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "distance": 5.744562646538029,
+          "baseCode": "P",
+          "rgb": {
+            "r": 215,
+            "g": 231,
+            "b": 225
+          },
+          "hex": "#D7E7E1",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 0.78
+            },
+            {
+              "code": "DXE",
+              "oz": 0.41
+            },
+            {
+              "code": "BVE",
+              "oz": 0.69
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "distance": 6.164414002968976,
+          "baseCode": "P",
+          "rgb": {
+            "r": 221,
+            "g": 224,
+            "b": 223
+          },
+          "hex": "#DDE0DF",
+          "tints": [
+            {
+              "code": "B",
+              "oz": 1.66
+            },
+            {
+              "code": "C",
+              "oz": 0.31
+            },
+            {
+              "code": "E",
+              "oz": 0.16
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
